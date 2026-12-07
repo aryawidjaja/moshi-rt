@@ -1,0 +1,8 @@
+moshi-rt
+Copyright (c) 2026 Mutaqin Aryawijaya
+
+Third-party work used by this project:
+
+The Moshi and Mimi models and the `moshi` package are the work of Kyutai and are
+used under their own licences (code: MIT; model weights: CC BY 4.0). The test
+clips in audio/ are derived from LibriSpeech (CC BY 4.0).

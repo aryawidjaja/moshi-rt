@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The Moshi and Mimi models and the `moshi` package are the work of Kyutai and are
-used under their own licences (code: MIT; model weights: CC BY 4.0). The test
-clips in audio/ are derived from LibriSpeech (CC BY 4.0).
