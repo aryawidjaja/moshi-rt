@@ -28,7 +28,7 @@ Moshi's source is not edited; the changes are applied at runtime to the loaded m
 
 A real call with the web app (sound on). Moshi runs on one Modal L4 in the US with all three changes, and the caller is in Jakarta. Halfway through, the caller cuts in to change the question, and Moshi changes course. The panel on the right is measured on the GPU while we talk.
 
-<!-- demo video goes here -->
+https://github.com/user-attachments/assets/ff65b905-677d-4a6b-82cb-eb2a7a76c9a5
 
 Over the whole 89-second call, Moshi produced 1,113 frames with none late, at a median of 46.6 ms per 80 ms frame (worst 47.5 ms). The browser round trip was 322 ms median, almost all of it network distance from Jakarta to the US. The full log of the call is in [`results/app_call_20261125_0446.json`](results/app_call_20261125_0446.json).
 
