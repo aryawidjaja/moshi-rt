@@ -24,6 +24,14 @@ Moshi's source is not edited; the changes are applied at runtime to the loaded m
 - **Almost the same output.** 98.55% of audio tokens match stock Moshi, teacher-forced on the same audio.
 - **Talk to it yourself.** `./start.sh` opens a web app on your own GPU, or on a temporary GPU in your Modal account.
 
+### See it in action
+
+A real call with the web app (sound on). Moshi runs on one Modal L4 in the US with all three changes, and the caller is in Jakarta. Halfway through, the caller cuts in to change the question, and Moshi changes course. The panel on the right is measured on the GPU while we talk.
+
+<!-- demo video goes here -->
+
+Over the whole 89-second call, Moshi produced 1,113 frames with none late, at a median of 46.6 ms per 80 ms frame (worst 47.5 ms). The browser round trip was 322 ms median, almost all of it network distance from Jakarta to the US. The full log of the call is in [`results/app_call_20261125_0446.json`](results/app_call_20261125_0446.json).
+
 <p align="center">
   <img src="figures/arch.png" alt="One 80 ms frame of Moshi" width="100%">
 </p>

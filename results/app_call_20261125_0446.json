@@ -2,8 +2,8 @@
  "meta": {
   "git_commit": "d5127e8",
   "machine": "Modal L4 (us-east endpoint), started with ./start.sh on the owner Modal account",
-  "command": "./start.sh, then one call in Chrome from Jakarta (http://127.0.0.1:8765)",
-  "client": "Chrome on macOS, wired headphones",
+  "command": "./start.sh, then one call in Safari from Jakarta (http://127.0.0.1:8765)",
+  "client": "Safari on macOS, wired headphones",
   "what": "Live web-app call recorded for the demo video (moshi-demo-live.mov). frame_ms is model time on the GPU per 80 ms frame; rtt_ms is browser-to-server ping.",
   "seed": "not fixed (live sampling)",
   "driver": "not reported by the app"
