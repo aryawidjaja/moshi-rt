@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="moshi-rt">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="392" viewBox="0 0 1280 392" role="img" aria-label="moshi-rt: 1.6x faster, 40% less GPU memory, 8 live calls on one L4, 98.55% same audio tokens">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f4f8"/><stop offset="1" stop-color="#e3e8ef"/></linearGradient>
     <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe5ee"/></linearGradient>
@@ -6,7 +6,8 @@
     <linearGradient id="stroke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa0f2"/><stop offset="1" stop-color="#1f5fbf"/></linearGradient>
     <radialGradient id="dot" cx="0.35" cy="0.3" r="0.75"><stop offset="0" stop-color="#7be3b9"/><stop offset="0.55" stop-color="#1baf7a"/><stop offset="1" stop-color="#0d7a53"/></radialGradient>
   </defs>
-  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="392" fill="url(#bg)"/>
+  <g transform="translate(0 -28)">
   <g fill="#ff7a3d" opacity="0.85">
     <rect x="852" y="128" width="9" height="44" rx="4.5"/><rect x="870" y="104" width="9" height="92" rx="4.5"/>
     <rect x="888" y="84" width="9" height="132" rx="4.5"/><rect x="906" y="114" width="9" height="72" rx="4.5"/>
@@ -28,5 +29,22 @@
     <circle cx="124" cy="60" r="4.5" fill="#ffffff" fill-opacity="0.7"/>
   </svg>
   <text x="246" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-1.5" fill="#1d2430">moshi-rt</text>
-  <text x="248" y="194" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#545e70">Real-time inference for full-duplex speech on one GPU</text>
+  <text x="248" y="194" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#545e70">Kyutai’s Moshi voice AI, faster and lighter</text>
+  </g>
+  <rect x="80" y="252" width="263" height="104" rx="20" fill="#ffffff" fill-opacity="0.62" stroke="#c9d2df" stroke-opacity="0.8"/>
+  <text x="104" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#1f5fbf">1.6×</text>
+  <text x="104" y="326" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d2430">faster</text>
+  <text x="104" y="346" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6a7486">77.2 → 48.2 ms per frame</text>
+  <rect x="365" y="252" width="263" height="104" rx="20" fill="#ffffff" fill-opacity="0.62" stroke="#c9d2df" stroke-opacity="0.8"/>
+  <text x="389" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#1f5fbf">40%</text>
+  <text x="389" y="326" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d2430">less GPU memory</text>
+  <text x="389" y="346" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6a7486">17.4 → 10.4 GB peak</text>
+  <rect x="650" y="252" width="263" height="104" rx="20" fill="#ffffff" fill-opacity="0.62" stroke="#c9d2df" stroke-opacity="0.8"/>
+  <text x="674" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#1f5fbf">8</text>
+  <text x="674" y="326" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d2430">live calls on one L4</text>
+  <text x="674" y="346" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6a7486">stock Moshi: 0 without late frames</text>
+  <rect x="935" y="252" width="263" height="104" rx="20" fill="#ffffff" fill-opacity="0.62" stroke="#c9d2df" stroke-opacity="0.8"/>
+  <text x="959" y="300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#1f5fbf">98.55%</text>
+  <text x="959" y="326" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d2430">same audio tokens</text>
+  <text x="959" y="346" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6a7486">as stock Moshi, teacher-forced</text>
 </svg>
